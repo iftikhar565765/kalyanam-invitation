@@ -654,10 +654,13 @@
   });
 
   var themePresets = {
-    /* moods of the kalyana card — blush-rose grounds, antique gold
-       hairlines, plum-wine ink and baby-blush accents, the language
-       of the luxurious Indian wedding card. Night tones appear in
-       the candlelit interludes & the opening.                       */
+    /* moods of the kalyana card — the default neelambari suite:
+       royal lapis nights, marble-ivory papers, antique gold
+       hairlines and a powder-blue silk envelope, with the jewel
+       accents of the Pichwai palette. Night tones appear in the
+       candlelit interludes & the opening. The earlier moods
+       remain available through the editor.                       */
+    neelambari: { burgundy: '#1E56A0', deep: '#133E77', wine: '#0E2547', crimson: '#6E96CE', champagne: '#C9A260', soft: '#AD8445', parchment: '#EAF0F8', ivory: '#F2F6FB', paper: '#FAFCFF', night: '#0D1F3C', nightDeep: '#081426', olive: '#3D6B8C', oliveDeep: '#274E68', sage: '#A6BFD8', rose: '#BCD3EA', ink: '#1C2E44', inkSoft: '#4A607C', charcoal: '#7E92AC' },
     blush:    { burgundy: '#A21D57', deep: '#7E1140', wine: '#55122D', crimson: '#DB6E95', champagne: '#C9A260', soft: '#AD8445', parchment: '#FAEDEF', ivory: '#FDF6F5', paper: '#FFFBFA', night: '#2E0F1F', nightDeep: '#1E0714', olive: '#8C5C6A', oliveDeep: '#6F4552', sage: '#BE96A3', rose: '#F5C6D8', ink: '#3A1626', inkSoft: '#724A5C', charcoal: '#B092A0' },
     marigold: { burgundy: '#C2410F', deep: '#9A3009', wine: '#5C1B06', crimson: '#E06A2B', champagne: '#F2A007', soft: '#BC7A08', parchment: '#FBF2DC', ivory: '#FCF4E0', paper: '#FFFBEE', night: '#33150A', nightDeep: '#240D05', olive: '#4E6B2A', oliveDeep: '#39511B', sage: '#A0A97B', rose: '#E89A56', ink: '#33200F', inkSoft: '#6E4A22', charcoal: '#A68B68' },
     rani:     { burgundy: '#D81E5B', deep: '#AC1046', wine: '#6E0930', crimson: '#F0558B', champagne: '#F2A007', soft: '#BC7A08', parchment: '#FDF0E4', ivory: '#FDF2E9', paper: '#FFF9F1', night: '#38091F', nightDeep: '#280515', olive: '#8E2A5C', oliveDeep: '#6E1C45', sage: '#B07F97', rose: '#F585AC', ink: '#33101F', inkSoft: '#70304B', charcoal: '#A67A8C' },

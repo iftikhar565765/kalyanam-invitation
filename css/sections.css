@@ -1,10 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════
-   KALYANAM · sections.css — the rose suite
+   KALYANAM · sections.css — the neelambari suite
    ---------------------------------------------------------------
-   Blush-ivory scenes alternating with candlelit plum-rose
-   interludes, gold hairlines everywhere, soft layered shadows —
-   and at the heart of it, the invitation card itself: a die-cut
-   mehrab of blush cream and antique gold, every corner
+   Lapis-ivory scenes alternating with candlelit lapis interludes,
+   gold hairlines everywhere, soft layered shadows — and at the
+   heart of it, the invitation card itself: a die-cut mehrab of
+   marble cream and antique gold, every corner
    overflowing with blossoms, bells, lamps and a peacock, the
    words set straight down the middle like the reference card.
    ═══════════════════════════════════════════════════════════════ */
@@ -103,7 +103,7 @@
   height: auto;
   z-index: 1;
   pointer-events: none;
-  filter: drop-shadow(0 30px 46px rgba(14, 3, 9, .55)) drop-shadow(0 6px 14px rgba(14, 3, 9, .35));
+  filter: drop-shadow(0 30px 46px rgba(6, 12, 24, .55)) drop-shadow(0 6px 14px rgba(6, 12, 24, .35));
 }
 
 .karch-line { stroke: var(--card-gold); stroke-width: 1.4; }
@@ -127,7 +127,7 @@
 .kcard-ganesha { display: grid; justify-items: center; }
 .kcard-ganesha__art {
   width: clamp(58px, 14.5%, 92px);
-  filter: drop-shadow(0 3px 6px rgba(126, 44, 72, .22));
+  filter: drop-shadow(0 3px 6px rgba(30, 58, 95, .22));
 }
 
 .kcard-shloka {
@@ -181,10 +181,10 @@
   z-index: 2;
   margin: 0 5.76%;
   background-color: var(--card-cream);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23B2854E' stroke-opacity='.09'%3E%3Cpath d='M28 7 L49 28 L28 49 L7 28 Z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='1.2' fill='%23B2854E' fill-opacity='.08'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23A98A4E' stroke-opacity='.09'%3E%3Cpath d='M28 7 L49 28 L28 49 L7 28 Z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='1.2' fill='%23A98A4E' fill-opacity='.08'/%3E%3C/svg%3E");
   border-inline: 1px solid var(--card-gold-soft);
   border-bottom: 1px solid var(--card-gold-soft);
-  box-shadow: 0 26px 44px -20px rgba(14, 3, 9, .55);
+  box-shadow: 0 26px 44px -20px rgba(6, 12, 24, .55);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -300,8 +300,8 @@
 .korn { position: absolute; z-index: 3; pointer-events: none; }
 .korn img { width: 100%; height: auto; display: block; }
 
-.korn--cascade-tl { top: -2.6%; left: -6.5%; width: 30%; filter: drop-shadow(0 10px 18px rgba(14, 3, 9, .35)); }
-.korn--cascade-tr { top: -2.6%; right: -6.5%; width: 30%; transform: scaleX(-1); filter: drop-shadow(0 10px 18px rgba(14, 3, 9, .35)); }
+.korn--cascade-tl { top: -2.6%; left: -6.5%; width: 30%; filter: drop-shadow(0 10px 18px rgba(6, 12, 24, .35)); }
+.korn--cascade-tr { top: -2.6%; right: -6.5%; width: 30%; transform: scaleX(-1); filter: drop-shadow(0 10px 18px rgba(6, 12, 24, .35)); }
 
 .korn--spray-tl { top: 12.5%; left: -8.5%; width: 21%; transform: rotate(-26deg); }
 .korn--spray-tr { top: 12.5%; right: -8.5%; width: 21%; transform: scaleX(-1) rotate(-26deg); }
@@ -326,7 +326,7 @@
 .korn--jasmine-r { top: -2%; right: 23.5%; width: 13.5%; transform: scaleX(-1) rotate(90deg); transform-origin: 0 0; opacity: .95; z-index: 4; }
 
 .korn--pavilion { top: 33%; left: -10%; width: 32%; }
-.korn--drape { top: 30%; right: -7.5%; width: 23%; filter: drop-shadow(0 14px 22px rgba(14, 3, 9, .4)); }
+.korn--drape { top: 30%; right: -7.5%; width: 23%; filter: drop-shadow(0 14px 22px rgba(6, 12, 24, .4)); }
 
 .korn--lotus-bl { bottom: -1.6%; left: -6%; width: 27%; }
 .korn--lotus-br { bottom: -2.4%; right: -2.5%; width: 19.5%; }
@@ -385,7 +385,7 @@
   50% { transform: translateY(6px); }
 }
 
-/* ═══ DARK INTERLUDES — candlelit plum-rose night ═══════════════ */
+/* ══ DARK INTERLUDES — candlelit lapis night ═══════════════ */
 
 .scene--std,
 .scene--itinerary,
@@ -544,7 +544,7 @@
   margin-top: 38px;
   width: 92px;
   aspect-ratio: 1;
-  filter: drop-shadow(0 10px 20px rgba(10, 2, 7, .45));
+  filter: drop-shadow(0 10px 20px rgba(6, 12, 24, .45));
 }
 .seal__art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .seal__initials { position: relative; font-size: 1.3rem; color: var(--wine); }
@@ -839,7 +839,7 @@
   left: -28px;
   width: 78px;
   transform: rotate(-14deg);
-  filter: drop-shadow(0 6px 12px rgba(126, 44, 72, .18));
+  filter: drop-shadow(0 6px 12px rgba(30, 58, 95, .18));
 }
 .dresscode-label { color: var(--champagne-soft); }
 .dresscode-title {
@@ -926,7 +926,7 @@
   right: -13%;
   bottom: -9%;
   width: 33%;
-  filter: drop-shadow(0 10px 18px rgba(43, 21, 18, .3));
+  filter: drop-shadow(0 10px 18px rgba(12, 24, 44, .3));
 }
 
 .venue-description { margin-top: 46px; }
@@ -1007,7 +1007,7 @@
   border-radius: 4px;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  box-shadow: 0 14px 30px -18px rgba(10, 2, 7, .55);
+  box-shadow: 0 14px 30px -18px rgba(6, 12, 24, .55);
 }
 .count-num {
   display: block;
@@ -1102,7 +1102,7 @@
   z-index: 0;
   width: clamp(140px, 16vw, 240px);
   opacity: .94;
-  filter: drop-shadow(0 12px 24px rgba(10, 2, 7, .55));
+  filter: drop-shadow(0 12px 24px rgba(6, 12, 24, .55));
   pointer-events: none;
 }
 .closing-bloom--l { left: 0; }
@@ -1154,7 +1154,7 @@
   margin-top: 32px;
   width: 96px;
   aspect-ratio: 1;
-  filter: drop-shadow(0 10px 20px rgba(10, 2, 7, .45));
+  filter: drop-shadow(0 10px 20px rgba(6, 12, 24, .45));
 }
 
 .closing-actions {

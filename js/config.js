@@ -136,7 +136,7 @@ window.HEIRLOOM = {
     paletteKicker: "The Colours of the Day",
     paletteTitleFirst: "The wedding",
     paletteTitleSecond: "palette",
-    paletteIntro: "Rani pink flowing into baby blush, antique gold on ivory cream, candlelight on plum — the colours of our celebration.",
+    paletteIntro: "Neelambari blue and antique gold on moonlit ivory, with the glint of peacock teal and lotus pink — the colours of our celebration.",
     dressCodeLabel: "Attire · Traditional Festive",
     dressCodeTitle: "Bright & joyous",
     dressCodeNote: "Kanjivaram sarees, silk dhotis and jewel tones are most welcome — dress as splendidly as you feel.",
@@ -183,14 +183,14 @@ window.HEIRLOOM = {
   },
 
   palette: [
-    { name: "Rani Pink",     color: "#A21D57" },
-    { name: "Rose Bloom",    color: "#DB6E95" },
-    { name: "Baby Blush",    color: "#F5C6D8" },
-    { name: "Antique Gold",  color: "#C9A260" },
-    { name: "Plum Wine",     color: "#55122D" },
-    { name: "Blush Ivory",   color: "#FDF6F5" }
+    { name: "Neelambari Blue", color: "#1E56A0" },
+    { name: "Lapis Night",     color: "#0D1F3C" },
+    { name: "Antique Gold",    color: "#C9A260" },
+    { name: "Lotus Pink",      color: "#E7A6BE" },
+    { name: "Peacock Teal",    color: "#2E6B7E" },
+    { name: "Moonlit Ivory",   color: "#F2F6FB" }
   ],
-  theme: "blush",
+  theme: "neelambari",
   themeColors: {},
   fonts: {
     editorial: "cormorant",

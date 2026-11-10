@@ -1,36 +1,38 @@
 /* ═══════════════════════════════════════════════════════════════
-   KALYANAM · variables.css — the rose kalyanam
+   KALYANAM · variables.css — the neelambari kalyanam
    ---------------------------------------------------------------
-   A luxurious blush-and-rose Indian wedding suite: deep rani
-   pink flowing into baby blush, antique gold hairlines, soft
-   layered shadows and generous air. The dark interludes are a
-   plum-rose night lit by candle glow. Every token here is
+   A royal lapis-and-gold Indian wedding suite: neelambari —
+   the blue of the ceremonial silk — poured over the whole
+   celebration like moonlight on a palace lake. Deep lapis
+   nights, marble-ivory papers, antique gold hairlines, a
+   powder-blue silk envelope, and the jewel accents of the
+   Pichwai palette: lotus pink, peacock teal, marigold. Every token here is
    overwritten at runtime by main.js applyTheme() from the
-   editor's palettes, so the moods (blush, marigold, rani,
+   editor's palettes, so the moods (neelambari, blush, marigold, rani,
    peacock, sindoor) recolour the whole suite. Defaults mirror
-   the blush preset.
+   the neelambari preset.
    ═══════════════════════════════════════════════════════════════ */
 
 :root {
-  /* ── the kalyana palette (blush mood — rose luxury) ────────── */
-  --burgundy:      #A21D57;   /* rani rose — primary accent       */
-  --burgundy-deep: #7E1140;   /* compressed rosewine              */
-  --wine:          #55122D;   /* plum rose — strong ink           */
-  --crimson:       #DB6E95;   /* rose bloom — blossom accent      */
+  /* ── the kalyana palette (neelambari mood — lapis & gold) ────────── */
+  --burgundy:      #1E56A0;   /* royal sapphire — primary accent  */
+  --burgundy-deep: #133E77;   /* compressed lapis                 */
+  --wine:          #0E2547;   /* midnight indigo — strong ink     */
+  --crimson:       #6E96CE;   /* lotus-dusk blue — blossom accent */
   --champagne:     #C9A260;   /* antique gold                     */
   --champagne-soft:#AD8445;   /* burnished gold                   */
-  --parchment:     #FAEDEF;   /* blush light wash                 */
-  --ivory:         #FDF6F5;   /* blush ivory page ground          */
-  --paper-raised:  #FFFBFA;   /* raised card paper                */
-  --night:         #2E0F1F;   /* plum-rose night (dark bands)     */
-  --night-deep:    #1E0714;
-  --olive:         #8C5C6A;   /* dusty rosewood                   */
-  --olive-deep:    #6F4552;
-  --sage:          #BE96A3;
-  --rose:          #F5C6D8;   /* baby pink                        */
-  --ink:           #3A1626;   /* warm plum ink                    */
-  --ink-soft:      #724A5C;
-  --charcoal:      #B092A0;
+  --parchment:     #EAF0F8;   /* ice-blue light wash              */
+  --ivory:         #F2F6FB;   /* moonlit marble page ground       */
+  --paper-raised:  #FAFCFF;   /* raised card paper                */
+  --night:         #0D1F3C;   /* lapis night (dark bands)         */
+  --night-deep:    #081426;
+  --olive:         #3D6B8C;   /* peacock teal ink                 */
+  --olive-deep:    #274E68;
+  --sage:          #A6BFD8;
+  --rose:          #BCD3EA;   /* neelambari powder-blue silk      */
+  --ink:           #1C2E44;   /* deep indigo ink                  */
+  --ink-soft:      #4A607C;
+  --charcoal:      #7E92AC;
 
   /* ── derived golds ────────────────────────────────────────── */
   --gold:          var(--champagne);
@@ -45,7 +47,7 @@
   --paper-wash:    color-mix(in srgb, var(--burgundy) 3%, var(--paper-raised));
   --cream-deep:    color-mix(in srgb, var(--parchment) 62%, var(--ivory) 38%);
 
-  /* ── the night's own derived tones — candlelit plum ───────── */
+  /* ── the night's own derived tones — candlelit lapis ───────── */
   --sky-1:         var(--night-deep);
   --sky-2:         color-mix(in srgb, var(--night) 84%, var(--burgundy) 16%);
   --glass:         color-mix(in srgb, var(--night) 55%, transparent);
@@ -104,17 +106,17 @@
   --ease-soft:     cubic-bezier(.22, .61, .21, 1);
 
   /* ── the printed card keeps its own soft palette ────────────
-     (the hero is a replica of the reference card: blush cream,
-     antique gold line-work and wine-rose script — constant, so
-     the card always prints true regardless of the site mood)   */
-  --card-cream:    #FDF3EC;
-  --card-cream-2:  #FAEBE2;
-  --card-gold:     #B2854E;
-  --card-gold-soft:#CDA878;
-  --card-maroon:   #7E2C48;
-  --card-rose:     #C97493;
-  --card-ink:      #553028;
-  --card-ink-soft: #77503F;
+     (the hero is a marble-ivory card: antique gold line-work,
+     deep lapis ink and powder-blue script — constant, so the
+     card always prints true regardless of the site mood)   */
+  --card-cream:    #F7F4ED;
+  --card-cream-2:  #F0EDE3;
+  --card-gold:     #A98A4E;
+  --card-gold-soft:#C6AB7C;
+  --card-maroon:   #1E3A5F;
+  --card-rose:     #6E93BF;
+  --card-ink:      #2A3C55;
+  --card-ink-soft: #55677F;
 }
 
 /* ── one stage system for every scene ─────────────────────────── */
